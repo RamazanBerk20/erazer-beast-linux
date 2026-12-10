@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Erazer Control
+GenericName=Keyboard Lighting
+Comment=Keyboard lighting and system overview for the Medion Erazer Beast 18 X1 (unofficial)
+Exec=erazer-control
+Icon=erazer-control
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+Keywords=rgb;keyboard;backlight;erazer;medion;
+StartupWMClass=erazer-control

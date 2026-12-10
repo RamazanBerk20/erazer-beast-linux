@@ -12,8 +12,7 @@ Effects:
   flow, wave                   moving rainbow / wave
   starlight                    random keys twinkle
   ripple, mark                 reactive: ripple from / glow on pressed keys
-  radar                        rainbow gradient
-  music                        audio-reactive (needs audio data from the host; mostly dark)
+  radar                        rainbow colors sweeping around in a circle
 
 COLOR: a name (red, green, blue, white, yellow, orange, cyan, purple, pink),
        hex (ff8800 or #ff8800) or r,g,b (255,136,0)
@@ -31,7 +30,7 @@ GROUP_KEYBOARD = 1
 EFFECTS = {
     "off": 0x0, "on": 0x1, "static": 0x2, "breath": 0x3, "cycle": 0x4,
     "flow": 0x5, "wave": 0x6, "starlight": 0x7, "ripple": 0x8, "snake": 0x9,
-    "mark": 0xA, "radar": 0xB, "music": 0xC,
+    "mark": 0xA, "radar": 0xB,
 }
 ALIASES = {"always": "static", "gradual": "cycle", "twinkle": "starlight",
            "rain": "snake", "reactive": "mark", "gradient": "radar"}

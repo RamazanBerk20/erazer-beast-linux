@@ -47,8 +47,8 @@ The protocol comes from **Medion's official Control Center** (package `BYDPERCIS
 | `0x18` | Ripples | reactive: a ripple spreads from each key press | no |
 | `0x19` | Snake | streaks moving across the keys | yes |
 | `0x1A` | Mark | reactive: pressed key glows, new color each press | no |
-| `0x1B` | Radar | rainbow gradient (the app also uses it for "gradient breath") | no |
-| `0x1C` | Music | audio-reactive. The app feeds audio data; on its own it stays dark. | no |
+| `0x1B` | Radar | rainbow colors sweeping around in a circle (the app also uses it for "gradient breath") | no |
+| `0x1C` | Music | stays dark. It needs audio data from the host, but Medion's app computes a volume level (`AudioCapturer.MaxVolumn`) and never sends it, and its UI doesn't offer the mode. Playing audio doesn't light it up either, so it's left out. | no |
 
 ### `0x0_` device control
 
