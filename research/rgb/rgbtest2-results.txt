@@ -1,0 +1,10 @@
+A rainbow (0x14) -> Keyboard is breathing now, (colors fade to others, it changes)
+B wave, sent GREEN (0x16) -> green wave
+C wave, sent BLUE (0x16) -> green wave
+D breath, sent RED (0x12) -> green const, doesn't change
+E breath, sent GREEN (0x12) -> green const, doesn't change
+F flow (0x15) -> Like a video frame, colors flow to right
+G clock, sent RED (0x13) -> White breath, it opens and closes
+H static RED, shifted bytes -> Keyboard breathes, closes and opens as new color
+I zone1 static RED (0x60) -> Keyboard breathes, closes and opens as new color
+J breath RED, shifted bytes -> off

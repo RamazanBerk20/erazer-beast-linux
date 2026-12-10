@@ -1,0 +1,13 @@
+A static, plain -> green bright
+B static, brightness ~25% -> green low bright
+C static, byte3=1 -> green bright
+D static, byte3=2 -> green bright
+E static, byte4=1 -> green bright but seems like more bright
+F static, byte4=2 -> green bright but I feel like it's getting more bright
+G static, byte5=1 -> looks same? I don't feel it
+H static, byte5=2 -> Same
+I static, byte6=1 -> Same
+J static, byte6=2 -> Same
+K static, byte11=1 -> Same
+L static, red in bytes 3-5 -> Still green
+M static, red in bytes 11-13 -> Same

@@ -1,0 +1,6 @@
+0x18 -> Pressing button sends a circular wave like touching water, is it called ripple?
+0x1A -> Makes the pressed button bright, others are off, after few seconds it gets closed. Button color changes each press
+0x1C -> off
+0x1D -> off
+0x1E -> off
+0x1F -> off

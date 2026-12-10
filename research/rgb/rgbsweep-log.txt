@@ -1,0 +1,26 @@
+   0.00s  SYNC off
+   4.31s  step 01 on 0x11
+  10.31s  step 02 static 0x12
+  16.31s  step 03 static again 0x12
+  22.31s  step 04 static again 0x12
+  28.31s  step 05 static again 0x12
+  34.32s  step 06 breath 0x13
+  40.32s  step 07 breath again 0x13
+  46.32s  step 08 cycle 0x14
+  52.32s  step 09 cycle again 0x14
+  58.33s  step 10 flow 0x15
+  64.33s  step 11 flow again 0x15
+  70.33s  step 12 wave 0x16
+  76.33s  step 13 wave again 0x16
+  82.34s  step 14 wave again 0x16
+  88.34s  step 15 unknown 0x17 0x17
+  94.34s  step 16 unknown 0x18 0x18
+ 100.35s  step 17 unknown 0x19 0x19
+ 106.35s  step 18 unknown 0x1A 0x1A
+ 112.35s  step 19 unknown 0x1B 0x1B
+ 118.35s  step 20 unknown 0x1C 0x1C
+ 124.36s  step 21 unknown 0x1D 0x1D
+ 130.36s  step 22 unknown 0x1E 0x1E
+ 136.36s  step 23 unknown 0x1F 0x1F
+ 142.36s  SYNC off (end)
+ 146.67s  done, back to cycle
