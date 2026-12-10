@@ -1,0 +1,23 @@
+   0.00s  SYNC off
+   4.31s  step 01 cycle baseline
+  15.61s  step 02 cycle len5 b11=1
+  26.91s  step 03 cycle len5 b11=9
+  38.22s  step 04 cycle len8 b11-14=1
+  49.52s  step 05 cycle len8 b11-14=9
+  60.83s  step 06 cycle len8 b3-6=1
+  72.13s  step 07 cycle len8 b3-6=9
+  83.43s  step 08 cycle len60 b11-62=1
+  94.74s  step 09 cycle len60 b11-62=9
+ 106.04s  step 10 cycle baseline
+ 117.34s  step 11 breath baseline
+ 128.65s  step 12 breath len5 b11=1
+ 139.95s  step 13 breath len5 b11=9
+ 151.26s  step 14 breath len8 b11-14=1
+ 162.56s  step 15 breath len8 b11-14=9
+ 173.87s  step 16 breath len8 b3-6=1
+ 185.17s  step 17 breath len8 b3-6=9
+ 196.47s  step 18 breath len60 b11-62=1
+ 207.78s  step 19 breath len60 b11-62=9
+ 219.08s  step 20 breath baseline
+ 230.08s  SYNC off (end)
+ 234.39s  done, back to cycle

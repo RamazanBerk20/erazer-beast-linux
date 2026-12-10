@@ -1,0 +1,13 @@
+A baseline flow -> same
+byte3=1 -> slower
+byte3=5 -> same
+byte4=1 -> seems like faster?
+byte4=5 -> like the first one, I think
+byte5=1 -> same
+byte5=5 -> faster???
+byte6=1 -> slower
+byte6=5 -> same as first
+byte11=1 -> slower? than first but not much
+byte11=5 -> same as first
+byte12=1 -> faster, I think
+byte12=5 -> same as first

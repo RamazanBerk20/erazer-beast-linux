@@ -1,0 +1,16 @@
+   0.00s  SYNC off
+   4.30s  step 01 cycle baseline 0,0,0
+  15.61s  step 02 cycle b7=1
+  26.91s  step 03 cycle b7=9
+  38.22s  step 04 cycle b7=255
+  49.52s  step 05 cycle baseline 0,0,0
+  60.83s  step 06 cycle b8=1
+  72.13s  step 07 cycle b8=9
+  83.43s  step 08 cycle b8=255
+  94.74s  step 09 cycle baseline 0,0,0
+ 106.04s  step 10 cycle b9=1
+ 117.35s  step 11 cycle b9=9
+ 128.65s  step 12 cycle b9=255
+ 139.96s  step 13 cycle baseline 0,0,0
+ 150.96s  SYNC off (end)
+ 155.26s  done, back to cycle

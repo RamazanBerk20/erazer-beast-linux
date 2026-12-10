@@ -1,0 +1,15 @@
+baseline     hue travel   194 deg in 10.8 s -> loop  20.0 s
+byte3=1      hue travel   196 deg in 10.8 s -> loop  19.9 s
+byte3=9      hue travel   199 deg in 10.8 s -> loop  19.6 s
+byte4=1      hue travel   198 deg in 10.8 s -> loop  19.7 s
+byte4=9      hue travel   198 deg in 10.8 s -> loop  19.7 s
+byte5=1      hue travel   198 deg in 10.8 s -> loop  19.7 s
+byte5=9      hue travel   197 deg in 10.8 s -> loop  19.8 s
+baseline     hue travel   199 deg in 10.8 s -> loop  19.5 s
+byte6=1      hue travel   200 deg in 10.8 s -> loop  19.5 s
+byte6=9      hue travel   197 deg in 10.8 s -> loop  19.8 s
+byte11=1     hue travel   201 deg in 10.8 s -> loop  19.4 s
+byte11=9     hue travel   198 deg in 10.8 s -> loop  19.6 s
+byte12=1     hue travel   200 deg in 10.8 s -> loop  19.5 s
+byte12=9     hue travel   198 deg in 10.8 s -> loop  19.7 s
+baseline     hue travel   198 deg in 10.8 s -> loop  19.6 s

@@ -1,0 +1,18 @@
+   0.00s  SYNC off
+   4.31s  step 01 baseline
+  16.61s  step 02 byte3=1
+  28.91s  step 03 byte3=9
+  41.22s  step 04 byte4=1
+  53.52s  step 05 byte4=9
+  65.83s  step 06 byte5=1
+  78.13s  step 07 byte5=9
+  90.43s  step 08 baseline
+ 102.74s  step 09 byte6=1
+ 115.04s  step 10 byte6=9
+ 127.35s  step 11 byte11=1
+ 139.65s  step 12 byte11=9
+ 151.95s  step 13 byte12=1
+ 164.26s  step 14 byte12=9
+ 176.56s  step 15 baseline
+ 188.56s  SYNC off (end)
+ 192.87s  done, back to cycle

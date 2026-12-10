@@ -1,0 +1,24 @@
+Round 2 (video 2026-12-10 12:00, sync offset 2.1 s). Cycle: total hue travel in 10.1 s window.
+Breath: luminance autocorrelation period.
+cycle baseline             hue 162 deg
+cycle len5 b11=1           hue 163 deg
+cycle len5 b11=9           hue 167 deg
+cycle len8 b11-14=1        hue 166 deg
+cycle len8 b11-14=9        hue 174 deg
+cycle len8 b3-6=1          hue 175 deg
+cycle len8 b3-6=9          hue 174 deg
+cycle len60 b11-62=1       hue 175 deg
+cycle len60 b11-62=9       hue 174 deg
+cycle baseline             hue 174 deg
+breath baseline            period 5.0 s
+breath len5 b11=1          period 5.0 s
+breath len5 b11=9          period 5.2 s
+breath len8 b11-14=1       period 4.9 s
+breath len8 b11-14=9       period -  (no clear peak)
+breath len8 b3-6=1         period 5.0 s
+breath len8 b3-6=9         period 5.1 s
+breath len60 b11-62=1      period 5.0 s
+breath len60 b11-62=9      period 5.0 s
+breath baseline            period 5.0 s
+Conclusion: no speed change. Round 3 (bytes 7-8) was judged by eye only: no change.
+The official Control Center later confirmed it: its speed slider handler is empty.
