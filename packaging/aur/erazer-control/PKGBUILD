@@ -10,7 +10,7 @@ depends=('qt6-base' 'libxkbcommon' 'hicolor-icon-theme' 'gcc-libs' 'glibc')
 makedepends=('cmake' 'ninja' 'pkgconf')
 optdepends=('nvidia-utils: GPU and VRAM usage in the system overview')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('06b1d9f04aa6ddeeb574fdc94f0c9cac8b7a96245a8b7893c6e934a9fad3e27b')
 
 build() {
   cmake -S "erazer-beast-linux-$pkgver/app" -B build -G Ninja \

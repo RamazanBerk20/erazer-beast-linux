@@ -11,7 +11,7 @@ optdepends=('nvidia-utils: GPU and VRAM usage in the system overview')
 provides=("erazer-control=$pkgver")
 conflicts=('erazer-control')
 source=("$url/releases/download/v$pkgver/erazer-control-$pkgver-x86_64.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('70dff48dcccef63952edf4c4e1e7abae96ec0a0fe89f33859eaef78af454b5e5')
 
 package() {
   cd "erazer-control-$pkgver-x86_64"
