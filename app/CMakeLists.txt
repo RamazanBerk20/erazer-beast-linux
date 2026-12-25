@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(erazer-control VERSION 0.1.0 LANGUAGES CXX)
+project(erazer-control VERSION 0.1.1 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -40,7 +40,7 @@ install(DIRECTORY icons/hicolor DESTINATION share/icons)
 # Distribution packages install the udev rule so users can reach the RGB controller without root.
 option(INSTALL_UDEV_RULE "Install the udev rule into lib/udev/rules.d" OFF)
 if(INSTALL_UDEV_RULE)
-  install(FILES ../udev/99-erazer-kbd.rules DESTINATION lib/udev/rules.d)
+  install(FILES ../udev/70-erazer-kbd.rules DESTINATION lib/udev/rules.d)
 endif()
 # `erazer` = the same binary in CLI mode (it checks its own name)
 install(CODE "execute_process(COMMAND \${CMAKE_COMMAND} -E create_symlink erazer-control \"\$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/bin/erazer\")")

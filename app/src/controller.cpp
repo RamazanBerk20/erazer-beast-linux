@@ -119,6 +119,18 @@ void Controller::setColor(const QColor &c) { m_color = c; m_customColor = true; 
 void Controller::resetColor() { m_customColor = false; scheduleApply(); }
 void Controller::setBrightness(int pct) { m_brightness = qBound(0, pct, 100); scheduleApply(); }
 
+// Only on request: every save may wear the keyboard's flash.
+void Controller::saveToKeyboard()
+{
+    m_applyTimer.stop();
+    apply();
+    QTimer::singleShot(750, this, [this] {   // apply() sends the effect after 250 ms; let it settle
+        const bool ok = m_dev.send(kSaveKeyboard);
+        Q_EMIT deviceStatusChanged();
+        Q_EMIT savedToKeyboard(ok);
+    });
+}
+
 // ---------- app settings ----------
 
 bool Controller::autostart() const { return QFile::exists(autostartFile()); }

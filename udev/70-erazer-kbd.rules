@@ -1,3 +1,4 @@
 # Keyboard RGB controller of the Medion Erazer Beast 18 X1 (BYD N16, 340e:8002).
+# Must sort before 73-seat-late.rules, which grants the uaccess permission.
 # Lets logged-in local users control the lighting without root.
 KERNEL=="hidraw*", ATTRS{idVendor}=="340e", ATTRS{idProduct}=="8002", TAG+="uaccess"

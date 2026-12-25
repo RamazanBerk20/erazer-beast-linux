@@ -40,6 +40,7 @@ public Q_SLOTS:
     void setColor(const QColor &c);
     void resetColor();
     void setBrightness(int pct);
+    void saveToKeyboard();   // keeps the lighting across power-off
     void setAutostart(bool on);
     void setStartMinimized(bool on);
     void setCloseToTray(bool on);
@@ -57,6 +58,7 @@ public Q_SLOTS:
 Q_SIGNALS:
     void stateChanged();
     void deviceStatusChanged();
+    void savedToKeyboard(bool ok);
 
 private:
     void load();

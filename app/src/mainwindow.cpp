@@ -294,6 +294,12 @@ QWidget *MainWindow::buildLight()
     m_bright->setRange(0, 100);
     m_bright->setPageStep(10);
     right->addWidget(m_bright);
+    right->addSpacing(6);
+    m_save = new QPushButton(T("Save to keyboard"), page);
+    m_save->setObjectName(QStringLiteral("pill"));
+    m_save->setCursor(Qt::PointingHandCursor);
+    m_save->setToolTip(T("Show this lighting from the moment the laptop powers on"));
+    right->addWidget(m_save, 0, Qt::AlignLeft);
     right->addStretch();
     top->addLayout(right, 2);
 
@@ -307,6 +313,17 @@ QWidget *MainWindow::buildLight()
     connect(m_wheel, &ColorWheel::colorChanged, m_ctl, &Controller::setColor);
     connect(m_default, &QPushButton::clicked, m_ctl, &Controller::resetColor);
     connect(m_bright, &QSlider::valueChanged, m_ctl, &Controller::setBrightness);
+    connect(m_save, &QPushButton::clicked, this, [this] {
+        m_save->setEnabled(false);
+        m_ctl->saveToKeyboard();
+    });
+    connect(m_ctl, &Controller::savedToKeyboard, m_save, [this](bool ok) {
+        if (ok) m_save->setText(T("Saved"));
+        QTimer::singleShot(2000, m_save, [this] {
+            m_save->setText(T("Save to keyboard"));
+            m_save->setEnabled(m_ctl->lightOn());
+        });
+    });
     return page;
 }
 
@@ -324,6 +341,7 @@ void MainWindow::syncFromController()
     m_toggle->update();
     for (ModeTile *t : m_tiles) t->setEnabled(m_ctl->lightOn());
     m_wheel->setEnabled(info.color && m_ctl->lightOn());
+    m_save->setEnabled(m_ctl->lightOn());
     m_default->setEnabled(info.color && m_ctl->hasCustomColor());
     m_brightLabel->setText(QStringLiteral("%1%").arg(m_ctl->brightness()));
     m_hex->setText(info.color ? (m_ctl->hasCustomColor() ? m_ctl->color().name().toUpper() : T("default")) : QString());

@@ -23,6 +23,7 @@ erazer off
 | 10 lighting effects | ✅ | app, or `erazer <effect>` |
 | Any color (static, breath, snake) | ✅ | color wheel, or `erazer static ff8800` |
 | Brightness | ✅ | slider, or `erazer <effect> [color] <0-100>` |
+| Your lighting from power-on, before login | ✅ | **Save to keyboard** button, or `erazer save` (tested with static purple) |
 | Reactive typing (ripple, mark) | ✅ | `erazer ripple`, `erazer mark` |
 | Effect speed / direction | ➖ | fixed in firmware; the official app's speed slider sends nothing either |
 | Music mode | ➖ | the firmware mode needs audio data that even Medion's app never sends, so it stays dark and is left out |
@@ -40,7 +41,7 @@ yay -S erazer-control-bin    # prebuilt binary, no compiling
 yay -S erazer-control-git    # latest commit
 ```
 
-The packages install the udev rule too, so the app works without root right away (re-plug isn't needed; if the lights don't respond, log out and back in once).
+The packages install the udev rule too, so the app works without root right away (if the lights don't respond, reboot once).
 
 **From source**
 
@@ -71,7 +72,7 @@ No compiler? `./install.sh --script` installs a Python version of the command in
 | ![System overview](docs/screenshots/overview.png) | ![Settings](docs/screenshots/settings.png) |
 | ![Turkish UI with a Turkish Q keyboard](docs/screenshots/light-tr.png) | Turkish UI, Turkish Q keyboard in the preview |
 
-- **Light:** on/off, 10 modes with icons, a color wheel for Static/Breath/Snake (**Default** lets the keyboard pick its own colors), and brightness. The animated keyboard preview shows how each mode looks; click keys or type to try Ripple and Mark.
+- **Light:** on/off, 10 modes with icons, a color wheel for Static/Breath/Snake (**Default** lets the keyboard pick its own colors), brightness, and **Save to keyboard**, which stores the lighting in the keyboard so it shows from the moment you press the power button. The animated keyboard preview shows how each mode looks; click keys or type to try Ripple and Mark.
 - **Your keyboard layout:** the preview draws real legends for the keyboard layout you use (read from KDE's keyboard settings or the system, via xkbcommon), including the ISO shape with the extra key and the tall Enter. Turkish Q shows Ğ Ü Ş İ Ö Ç, German shows Ä Ö Ü, and so on. You can override it in Settings.
 - **System overview:** CPU, GPU, memory and VRAM usage, temperatures and the current fan mode. The NVIDIA GPU is only queried while it's already awake, so the overview never keeps the dGPU from sleeping.
 - **Languages:** English, Türkçe, Español, Français, Deutsch, Русский, العربية (right-to-left), 中文, 日本語 and 한국어. It follows the system language by default, and you can change it in Settings.
@@ -100,6 +101,7 @@ erazer EFFECT [COLOR] [BRIGHTNESS]   set an effect (brightness 0-100)
 erazer off | on                      lights off / back on
 erazer color COLOR                   change the color, keep the effect
 erazer brightness N                  change the brightness, keep the effect
+erazer save                          keep the current lighting in the keyboard, from power-on
 erazer status                        show the current settings
 erazer list                          list effects
 erazer gui                           open the Erazer Control window

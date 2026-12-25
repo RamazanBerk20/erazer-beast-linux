@@ -21,6 +21,7 @@ Usage:
   erazer off | on                      lights off / back on
   erazer color COLOR                   change the color, keep the effect
   erazer brightness N                  change the brightness, keep the effect
+  erazer save                          keep the current lighting in the keyboard, from power-on
   erazer status                        show the current settings
   erazer list                          list effects
   erazer gui                           open the Erazer Control window
@@ -142,7 +143,9 @@ int run(int argc, char **argv)
         return 0;
     }
 
+    if (cmd == "save" && !on) return fail("the lights are off; turn them on first");
     if (cmd == "off") on = false;
+    else if (cmd == "save") {}   // re-send the current lighting, then store it
     else if (cmd == "on") on = true;
     else if (cmd == "brightness") {
         bool ok = false;
@@ -192,6 +195,10 @@ int run(int argc, char **argv)
         ok = ok && dev.send(fx.code, useColor ? 0x01 : 0x00, useColor ? color : QColor(0, 0, 0),
                             uint8_t(qMin(255, int(pct * 2.55))));
     }
+    if (ok && cmd == "save") {
+        usleep(500000);   // let the effect settle before storing it
+        ok = dev.send(kSaveKeyboard);
+    }
     if (!ok) return fail(dev.error());
 
     st.setValue("light/on", on);
@@ -202,6 +209,7 @@ int run(int argc, char **argv)
     st.sync();
     notifyApp("reload");
 
+    if (cmd == "save") printf("saved to the keyboard: ");
     if (!on) puts("off");
     else if (fx.color && custom) printf("%s %s @ %d%%\n", fx.id, qPrintable(color.name()), pct);
     else printf("%s @ %d%%\n", fx.id, pct);

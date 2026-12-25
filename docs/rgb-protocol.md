@@ -54,7 +54,7 @@ The protocol comes from **Medion's official Control Center** (package `BYDPERCIS
 
 `0x00` Reset · `0x01` SaveKeyboard · `0x02` Version · `0x03` AutoCloseLight · `0x04` NoAutoCloseLight · `0x05` WinBan (Windows key off) · `0x06` WinEnable · `0x07` GetBrightness.
 
-These are sent with `[2]=0` and no data. **Not tested on this laptop yet.** `0x00` resets the controller. On the Infinix GT Book, `0x04` is "firmware update", so don't assume these codes carry over to other models.
+These are sent with `[2]=0` and no data. **`0x01` works on this laptop:** it stores the current lighting in the keyboard, which then shows it from power-on instead of the rainbow (verified with static purple at 80 %; the keyboard sends no reply). The app only sends it on request, since each save may wear the flash. **The others are not tested yet.** `0x00` resets the controller. On the Infinix GT Book, `0x04` is "firmware update", so don't assume these codes carry over to other models.
 
 ## Things that turned out to be true
 

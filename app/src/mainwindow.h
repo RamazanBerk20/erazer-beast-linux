@@ -49,7 +49,7 @@ private:
     ToggleSwitch *m_toggle = nullptr;
     QVector<ModeTile *> m_tiles;
     ColorWheel *m_wheel = nullptr;
-    QPushButton *m_default = nullptr;
+    QPushButton *m_default = nullptr, *m_save = nullptr;
     QLabel *m_colorNote = nullptr, *m_hex = nullptr;
     QSlider *m_bright = nullptr;
     QLabel *m_brightLabel = nullptr;

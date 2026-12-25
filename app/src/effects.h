@@ -6,6 +6,8 @@
 // Keyboard effects of the BYD N16 controller (command group 0x1_).
 // Codes and names come from Medion's Control Center (TxBuf.Command_Index.Keyboard_Light).
 // 0x1C (Music) is left out: it needs live audio data that even Medion's app never sends.
+inline constexpr uint8_t kSaveKeyboard = 0x01;   // stores the current lighting in the keyboard (survives power-off)
+
 enum class Fx { Static, Breath, Cycle, Flow, Wave, Starlight, Ripple, Snake, Mark, Radar };
 
 struct FxInfo {

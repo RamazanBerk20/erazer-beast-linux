@@ -3,6 +3,7 @@
 #include "icons.h"
 
 #include <QPainter>
+#include <QStyle>
 
 ToggleSwitch::ToggleSwitch(QWidget *parent) : QAbstractButton(parent)
 {
@@ -84,11 +85,24 @@ void NavButton::paintEvent(QPaintEvent *)
     p.drawText(QRectF(r.left(), r.top() + 58, r.width(), r.height() - 58), Qt::AlignHCenter | Qt::AlignTop, text());
 }
 
-RingGauge::RingGauge(QWidget *parent) : QWidget(parent) { setMinimumSize(220, 120); }
+RingGauge::RingGauge(QWidget *parent) : QWidget(parent)
+{
+    setMinimumSize(220, 120);
+    m_anim.setEasingCurve(QEasingCurve::OutCubic);
+    connect(&m_anim, &QVariantAnimation::valueChanged, this, [this](const QVariant &v) {
+        m_value = v.toDouble();
+        update();
+    });
+}
 
 void RingGauge::setValue(double pct, const QString &big, const QString &small)
 {
-    m_value = qBound(0.0, pct, 100.0);
+    m_anim.stop();
+    m_anim.setStartValue(m_value);
+    m_anim.setEndValue(qBound(0.0, pct, 100.0));
+    // Shorter than the 1.5 s poll; jumps straight there when desktop animations are off.
+    m_anim.setDuration(style()->styleHint(QStyle::SH_Widget_Animation_Duration, nullptr, this) > 0 ? 600 : 0);
+    m_anim.start();
     m_big = big;
     m_small = small;
     update();

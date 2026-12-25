@@ -8,7 +8,8 @@ prefix="$HOME/.local"
 
 case "$1" in
 --udev)
-    install -m 0644 "$here/udev/99-erazer-kbd.rules" /etc/udev/rules.d/99-erazer-kbd.rules
+    install -m 0644 "$here/udev/70-erazer-kbd.rules" /etc/udev/rules.d/70-erazer-kbd.rules
+    rm -f /etc/udev/rules.d/99-erazer-kbd.rules   # old name, loaded too late to work
     udevadm control --reload-rules
     udevadm trigger --subsystem-match=hidraw
     echo "udev rule installed."

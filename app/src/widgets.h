@@ -2,6 +2,7 @@
 #include "effects.h"
 
 #include <QAbstractButton>
+#include <QVariantAnimation>
 #include <QWidget>
 
 inline const QColor kAccent(30, 167, 255);
@@ -62,6 +63,7 @@ protected:
     void paintEvent(QPaintEvent *) override;
 
 private:
-    double m_value = 0;
+    double m_value = 0;   // drawn value, follows the animation
+    QVariantAnimation m_anim;
     QString m_big, m_small;
 };
